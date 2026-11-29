@@ -25,8 +25,8 @@ A real-time baby smile detection system using ONNX runtime and OpenCV. This appl
 ### Quick Start
 1. Clone this repository:
    ```bash
-   git clone https://github.com/yourusername/baby-smile-detector.git
-   cd baby-smile-detector
+   git clone https://github.com/rudzz1950/Baby-Smile-Detection.git
+   cd Baby-Smile-Detection
    ```
 
 2. Create and activate a virtual environment (recommended):
